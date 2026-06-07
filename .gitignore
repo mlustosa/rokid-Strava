@@ -1,0 +1,19 @@
+# Android Gradle build outputs
+build/
+*/build/
+.gradle/
+.kotlin/
+local.properties
+
+# Android Studio / IntelliJ files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Rokid Strava HUD</string>
+    <string name="select_device">Select Rokid Glasses Device:</string>
+    <string name="start_stream">Start Streaming to Glasses</string>
+    <string name="stop_stream">Stop Streaming</string>
+    <string name="status_idle">Status: Idle</string>
+    <string name="status_connecting">Status: Connecting over Bluetooth...</string>
+    <string name="status_connected">Status: Active &amp; Streaming to Glasses</string>
+</resources>
